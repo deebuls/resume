@@ -1,0 +1,56 @@
+# creative-resume.yaml - Fixed Creative Professional Style
+---
+# Document layout
+geometry: "margin=0.5in"
+fontsize: 10.5pt
+linestretch: 1.1
+documentclass: article
+pagestyle: empty
+
+# Colors
+colorlinks: true
+linkcolor: purple
+urlcolor: purple
+
+# LaTeX packages
+header-includes:
+  - \usepackage[utf8]{inputenc}
+  - \usepackage[T1]{fontenc}
+  - \usepackage{lmodern}
+  - \usepackage{enumitem}
+  - \usepackage{titlesec}
+  - \usepackage{xcolor}
+  - \usepackage{microtype}
+  - \usepackage{parskip}
+  - \usepackage{tcolorbox}
+  - \usepackage{fontawesome5}
+
+  # Define colors
+  - \definecolor{primary}{RGB}{124,58,237}
+  - \definecolor{secondary}{RGB}{59,130,246}
+  - \definecolor{accent}{RGB}{16,185,129}
+  - \definecolor{darktext}{RGB}{17,24,39}
+  - \definecolor{lightgray}{RGB}{249,250,251}
+  
+  # Section formatting with colored boxes
+  - \titleformat{\section}{\Large\bfseries\color{white}}{}{0em}{\colorbox{primary}}
+  - \titlespacing*{\section}{0pt}{15pt}{8pt}
+  
+  - \titleformat{\subsection}{\large\bfseries\color{darktext}}{}{0em}{}
+  - \titlespacing*{\subsection}{0pt}{12pt}{6pt}
+  
+  - \titleformat{\subsubsection}{\normalsize\bfseries\color{secondary}}{}{0em}{}
+  - \titlespacing*{\subsubsection}{0pt}{8pt}{4pt}
+  
+  # List formatting with colored bullets
+  - \setlist{nosep, leftmargin=1.2em}
+  - \setlist[itemize,1]{label=\textcolor{accent}{\textbullet}}
+  - \setlist[itemize,2]{label=\textcolor{secondary}{\textendash}}
+  
+  # Paragraph settings
+  - \setlength{\parskip}{4pt}
+  - \setlength{\parindent}{0pt}
+
+# Pandoc options
+toc: false
+---

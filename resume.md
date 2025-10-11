@@ -1,196 +1,225 @@
-# Deebul Nair <br>
-Wacholderweg 9, <br>
-Sankt Augustin, <br>
-Germany, 53757  <br>
-(+49) 015218672925  <br> 
-deebuls@gmail.com 
+---
+title: "Deebul Nair "
+author: "Senior Robotics Engineer"
+geometry: margin=0.5in
+fontfamily: libertinus
+fontsize: 10pt
+---
+\begin{center}
+\faEnvelope\ \href{mailto:deebuls@gmail.com}{deebuls@gmail.com} \quad
+\faPhone\ \href{tel:+4917676949162}{(+49) 176 76949162} \quad
+\faMapMarker\ \href{tel:+4917676949162}{Germany} \quad
+\faLinkedin\ \href{https://linkedin.com/in/deebulnair}{linkedin.com/in/deebulnair} \quad
+\faGithub\ \href{https://github.com/deebuls}{github.com/deebuls}
+\end{center}
+<!-- **Email:** deebuls@gmail.com | **Phone:** (+49) 176 76949162  | **Location:** Frankfurt, Germany -->
+<!-- **LinkedIn:** linkedin.com/in/deebulnair | **GitHub:** github.com/deebuls --> 
+# Professional Summary
+<!-- Highly experienced and results-driven **Senior Robotics Engineer** with 10+ years of expertise spanning Robotics, Embedded Systems, Deep Learning, and Computer Vision. Proven ability to **design, integrate, and deploy** robust, real-time software solutions on embedded and industrial platforms, specializing in **ROS/ROS2** integration, sensor fusion (Kalman/Particle Filters), and efficient deployment of CNN/DNN models. --> 
+Results-driven **Senior Robotics Engineer** with 10+ years of expertise in robotics, embedded systems, deep learning, and computer vision. Proven track record designing and deploying robust, real-time software solutions across embedded and industrial platforms. Expert in **C, C++,** and **Python** with specialization in **ROS/ROS2** architecture, perception systems, and efficient deployment of deep learning models on edge devices.
+<!-- Skilled in full software development lifecycle (DO-178B, ISO 26262), FMEA reliability engineering, and open-source contribution. -->
 
-## Work Experience
+---
 
-**Senior Robotics Engineer** <br>
-ST Engineering Applied Solutions <br>
-2022 -- present <br>
-ST Engineering <br>
+# Technical Skills
 
-* Developed and Integrated custom navigation stack for construction robots on top of ROS architecture.
-* Deployed robot control software on ARM based embedded systems.
-* Developed and deployed computer vision algorithms for water spray detection for construction robot. 
-* Demonstrated expertise in C/C++/Python programming, particularly in an embedded environment, to ensure efficient and high-performance code execution.
-* Temporal sensor fusion in DNN with different probabilistic methods Kalman Filter, Particle Filter. 
-* Ported robot software from ROS1 to ROS2.
-* Integrated the software with various ROS/ROS2 modules, ensuring seamless communication and compatibility with existing systems.
-* Wrote detailed documentation, including design specifications, user manuals, and technical guides, to facilitate seamless knowledge transfer and maintain system integrity.
-* Expertly leveraged computer vision frameworks and libraries such as Torch, PyTorch, Tensorflow, Tflite, ONNX, and OpenCV to develop and deploy robust applications.
-* Collaborated effectively with a team of engineers, fostering an environment of innovation and teamwork, while also being capable of independently driving projects forward.
+**Programming Languages:** C, C++, Python  
+**Robotics Frameworks:** ROS/ROS2, ros\_navigation/nav2, MoveIt, SMACH, Behaviour Tree  
+**Computer Vision & ML:** PyTorch, Tensorflow, Tflite, ONNX, OpenCV, PCL, Kornia, Scikit  
+**Embedded & Platforms:** ARM, PowerPC, Coral, Movidius, Raspberry Pi, VxWorks, Windriver Linux, OAD-D  
+**Tools & DevOps:** Docker, Kubernetes, Git, GitHub Actions, Jira, IBM Rational DOORS, Autotools, Make, CMake  
+**Domains & Standards:** Sensor Fusion (Kalman/Particle Filters), DO-178B, ISO 26262, FMEA, ARINC 822
 
+---
 
-**Senior Research Assistant** <br>
-Sesame Project <br>
-2017 -- 2022 <br>
-Bonn-Rhein-Sieg University of Applied Sciences<br>
+# Professional Experience
 
-* Led the technical design phase, collaborating with a cross-functional team to determine the optimal architecture and system requirements.
-* Defined and architected a software system for implementing deep learning and computer vision algorithms on embedded systems(Yolov8 / FOMO/ Resnet8).
-* Implemented the system, including architecture modifications and quantization, to ensure efficient processing and execution on embedded platforms(coral, movidius, rasbery pi, OAD-D).
-* Trained and Deployed Uncertainty estimation for Deep Neural Networks(DNN) to improve robustness, reliability and Dependability attributes.
-* Developed custom data collection rigs and smart annotation of data.
-* Utilized strong understanding of machine learning and computer vision algorithms, including CNN/deep learning, to design and optimize algorithms for efficient implementation on embedded systems.
-* Open source contribution for probabilistic programming languages.
-* Experiment Design and statistic test using Bayesian analysis for experiment reporting.
+## Senior Robotics Engineer | ST Engineering Applied Solutions | 2022 – Present
 
-**Team Leader** 
-b-it-bots Team  <br>
-2017 -- 2022 <br>
-Bonn-Rhein-Sieg University of Applied Sciences <br>
+### Overview
+Core member of a lean, agile robotics team responsible for developing and maintaining the complete robotics software stack from perception to deployment, enabling autonomous navigation and operation of mobile robot platforms.
 
-* Managing a team of software developers and roboticist.
-* Architecture Design, Software development(c++, python), Testing, CI, H/W Integration.
-* Integration of machine learning algorithms with ROS/ROS2 architecture.
-* Deep learning networks on embedded boards.
-* Maintainer for university open-source projects <https://github.com/b-it-bots>.
-* Porting ROS1 to ROS2.
-* Maintenance of multiple embedded robots like Youbot, Robile, Toyota HSR, Kinova arm.
-* Navigation stack (ros_navigation/nav2) deployment on multiple robots.
-* State machine development using SMACH and Behaviour Tree
-* Custom localization algorithm development and integration on robots with 3D lidar.
+### Key Responsibilities
+
+- Led the design, development, and maintenance of the complete perception system architecture integrating multiple sensor modalities including LIDAR (2D and 3D), RADAR, multi-camera arrays, and single-beam laser sensors
+- Established sensor fusion pipelines and calibration workflows to ensure accurate environmental awareness and robust object detection across diverse operational scenarios
+- Optimized perception algorithms for real-time performance while maintaining high accuracy in dynamic environments
+- Contributed to all layers of the robotics stack including perception, sensor drivers, simulation environments, hardware-in-the-loop (HIL) testing, deployment pipelines, system reliability, fleet management, and CI/CD infrastructure as part of a collaborative, cross-functional team
+- Participated in system architecture decisions, code reviews, and technical design discussions to ensure cohesive integration across software components
 
 
-**Research Assistant**  <br>
-DigiKlausur  <br>
-2016 -- 2017  <br>
-Prof. Paul Plöger, Bonn-Rhein-Sieg University of Applied Sciences
+### Key Projects & Technical Contributions
 
-* Docker, Kubernetes cluster deployment for the Jupyter notebook based electronic
-examination.
-* Deployed jupyterhub server on google cloud and OpenStack.
-* Supervised students in their research and development projects for NLP
-based auto-grading.
+**LIDAR-Based Feature Detection**
+- Developed LIDAR-based window and door detection algorithms for improved indoor navigation and semantic mapping
+- Implemented robust point cloud processing pipelines to identify architectural features in real-time
 
-**Research Software Developer**  <br>
-Machine learning tool development <br>
-2015 -- 2016  <br>
-Prof. Gerhard Kraetzschmar, Bonn-Rhein-Sieg University of Applied
-Sciences
+**Sensor Calibration Frameworks**
+- Created comprehensive calibration scripts and tooling for 2D Hokuyo LIDAR sensors, ensuring precise distance measurements
+- Developed calibration procedures for 3D Livox LIDAR systems and automating sensor alignment
 
-* Explainable AI methods for the *Decision Tree* machine learning
-algorithm.
-* Developed tool to visualize decision tree output developed using
-scikit-sklearn python package.
-* <https://github.com/deebuls/decision_tree_visualize>
+**Hardware Integration**
+- Implemented custom ROS driver for Waveshare motor controllers, enabling seamless integration with the robot's motion control system
+- Ensured reliable communication protocols and real-time control responsiveness
 
-**Senior Embedded Software Engineer**  <br>
-IMO Project 2012 -- 2014  <br>
-Rockwell Collins, Inc
+**Infrastructure Modernization**
+- Orchestrated ROS1 to ROS2 migration, refactoring codebases, updating dependencies, and ensuring backward compatibility where needed
+- Established CI/CD pipelines and testing frameworks to support the new ROS2 architecture
 
-* Software development of the smart router for AIRBUS A350.
-* Responsible for implementation of communication manager which
-co-ordinated availability of different communication medium(LAN, WLAN,
-GSM, SATCOM) and provided the user with uninterrupted service.
-* Involved in complete life cycle of software development from requirement
-writing(IBM Rational DOORS), designing(UML), development(C++), testing
-and software integration.
+**Fleet Management System**
+- Built custom AWS VPN-based fleet management infrastructure supporting secure remote access, diagnostics, and over-the-air updates
+- Implemented monitoring dashboards and alert systems for proactive fleet health management
 
-**Senior Embedded Software Engineer**  <br>
-ARINC 822 2012 -- 2013  <br>
-Rockwell Collins, Inc
+**Software Infrastructure & Deployment**
+- Architected and implemented containerized deployment solutions using Linux containers, enabling consistent, reliable software distribution across robot fleets
+- Designed and deployed custom secure remote management, monitoring, and updates of distributed robot fleets
 
-* Implemented the proposed ARINC specification 822 - Air/ground Wireless
-Communication (Gatelink).
-* Software development in C++ for communicating with the WLAN controllers
-and access point.
-* SDLC using IBM Rational DOORS
+### Technical Skills Demonstrated
+- **Robotics Frameworks:** ROS1, ROS2
+- **Sensors:** LIDAR (Hokuyo 2D, Livox 3D), RADAR, Cameras, Laser Sensors
+- **Programming:** Python, C++
+- **Infrastructure:** Linux Containers (Docker), AWS VPN, Cloud Architecture
+- **Tools:** Git, CI/CD, Calibration Toolchains
 
-**Embedded Software Engineer**  <br>
-Device Driver 2011 -- 2012  <br>
-Rockwell Collins, Inc
+### Robotics Software Developer | Bonn-Rhein-Sieg University of Applied Sciences | 2018 – 2022
 
-* Developed and maintained Linux device driver for custom FPGA chip on
-PowerPC MPC8572.
-* Developed and integrated Linux device driver for I2C protocol chip
-PCA555.
+### Overview
+Technical lead and software developer for the Sesame Project, responsible for architecting and implementing embedded deep learning solutions for robotic systems. Managed a team of software developers and roboticists while contributing to open-source robotics initiatives and maintaining multiple research robot platforms.
 
-**Associate Engineer**  <br>
-Board Support Package  <br>
-2010 -- 2011  <br>
-Rockwell Collins, Inc
+### Key Responsibilities
 
-* Developed board support package for a Windriver Linux based customized
-x86 board.
-* Operating system selection and configuration.
-* Boot loader selection and customizing to the board.
-* Compiling device drivers for the peripherals.
+<!-- **Technical Leadership & Team Management** -->
+- Led cross-functional teams of software developers and roboticists through the complete development lifecycle from requirements gathering to deployment
+- Directed the technical design phase, collaborating with stakeholders to determine optimal system architectures, hardware selections, and software requirements
+- Coordinated architecture design reviews, code quality standards, and integration strategies across multiple concurrent projects
+<!-- **Embedded Deep Learning & Computer Vision** -->
+- Architected and implemented a comprehensive software system for deploying deep learning and computer vision algorithms on resource-constrained embedded platforms
+- Designed and executed model optimization pipelines including architecture modifications, quantization, and pruning to enable real-time inference on embedded hardware (Coral TPU, Intel Movidius, Raspberry Pi, OAK-D)
+- Implemented multiple neural network architectures (YOLOv8, FOMO, ResNet8) optimized for edge deployment with latency and power consumption constraints
+<!-- **ROS/ROS2 Integration & System Architecture** -->
+- Integrated deep learning perception modules seamlessly with ROS/ROS2 ecosystems, ensuring standardized interfaces and real-time communication
+- Established CI/CD pipelines for automated testing, build verification, and deployment across heterogeneous robot platforms
+- Developed state machine architectures using SMACH and Behavior Trees for complex task execution and decision-making logic
+<!-- **Robot Platform Maintenance & Development** -->
+- Maintained and supported multiple research robot platforms including Youbot, Robile, Toyota HSR, and Kinova robotic arms
 
-## Technical Skills
+<!-- **Navigation & Localization** -->
+<!-- - Deployed and tuned navigation stacks (ros_navigation, Nav2) across multiple robot platforms with varying kinematic constraints and sensor configurations -->
+<!-- - Developed custom localization algorithms leveraging 3D LIDAR data for robust pose estimation in dynamic and complex environments -->
+<!-- - Optimized path planning and obstacle avoidance parameters for safe and efficient autonomous navigation -->
 
-* **Programming Languages**: C, C++, Python
-* **Platforms & Frameworks**: Robot Operating Systems(ROS/ROS2), Tensorflow,
-PyTorch, Scikit
-* **Tools & Libraries**: Git, Vim, Github actions, Docker, Travis, Lxc
-container
-* **Operating Systems**: Ubuntu, Debian, Linux, VxWorks, Windriver Linux
-* **Standards**: DO-178B, ISO 26262, FMEA, AIRINC 429
-* **Software Development**: Scrum, Jira, Git, Github
-* **Computer Vision Libraries**: OpenCV, PCL, Kornia
-* **Build Systems**: Autotools, Make, CMake
+<!-- **Open-Source Contribution & Community Engagement** -->
+<!-- - Served as maintainer for university open-source robotics projects at [b-it-bots](https://github.com/b-it-bots), managing contributions, issue triage, and release cycles -->
+<!-- - Contributed to probabilistic programming language ecosystems, enhancing tools for uncertainty-aware robotics applications -->
+<!-- - Fostered collaboration within the research community through documentation, code reviews, and knowledge sharing -->
 
-## Open Source Contributions
+### Key Projects & Technical Contributions
 
-### **b-it-bots** -- <https://github.com/b-it-bots/mas_industrial_robotics>\
-* ROS based software architecture for youBot industrial mobile robot.
-* contributor and administrator.
-* code base for different robots used in the lab.
+**Embedded AI Deployment Framework**
+- Architected end-to-end pipeline for training, optimizing, and deploying neural networks on diverse embedded platforms
+- Achieved real-time inference performance through strategic quantization and hardware-specific optimizations
+- Validated deployment across Coral Edge TPU, Movidius Neural Compute Stick, Raspberry Pi 4, and OAK-D spatial AI camera
 
-### **sa\_tool\_python** -- <https://github.com/deebuls/sa_tool_python>\
-* python based tool for fault diagnosis in robots.
-* contributor and maintainer
-* used as a teaching tool in the course "Fault detection and diagnosis"
+**Uncertainty-Aware Perception System**
+- Implemented single pass uncertainty estimation techniques for DNNs to provide calibrated uncertainty scores
+- Integrated uncertainty metrics into decision-making pipelines to improve system safety and failure detection
+- Validated approach through extensive experimental evaluation using Bayesian statistical methods
 
-### **BayesPy** -- <https://github.com/bayespy/bayespy/>\
-* tools for Bayesian inference with Python
-* contributor
+**Robustness & Reliability Engineering**
+- Developed and integrated deterministic uncertainty estimation techniques for Deep Neural Networks to quantify model confidence and improve system dependability
+- Conducted Bayesian analysis and statistical testing for rigorous experiment design and performance reporting
+- Contributed to open-source probabilistic programming languages to advance uncertainty quantification capabilities in the robotics community
 
-## Publications
+**Smart Data Collection & Annotation Platform**
+- Built modular data collection rigs with synchronized multi-sensor recording capabilities
+- Developed annotation software with intelligent suggestions, quality checks, and versioning support
+- Reduced annotation time and improved dataset quality for training perception models
 
-* **D. Nair**, N. Hochgeschwender, M. Olivares-Mendez, "**Maximum
-Likelihood Uncertainty Estimation: Robustness to Outliers**", in
-proceedings of the Workshop on Artificial Intelligence Safety 2022
-(SafeAI 2022) co-located with the Thirty-Sixth AAAI Conference on
-Artificial Intelligence (AAAI 2022)
+<!-- **Multi-Robot Navigation Deployment** -->
+<!-- - Successfully deployed Nav2 stack on heterogeneous robot platforms with customized configuration for each platform's capabilities -->
+<!-- - Developed platform-agnostic interfaces for seamless migration between different robot bases -->
 
-* A. Padalkar, M. Wasil, S. Mahajan, R. Kumar, D. Bakaraniya, R.
-Shirodkar, H. Andradi, D. Padmanabhan, C. Wiesse, A. Abdelrahman, S.
-Chavan, N. Gurulingan, **D. Nair**, S. Thoduka, I. Awaad, S. Schneider,
-P. G. Plöger, and G. K. Kraetzschmar, "**b-it-bots: Our Approach for
-Autonomous Robotics in Industrial Environments**", in Proceedings of the
-23rd RoboCup International Symposium, Sydney, Australia, 2019.
+### Technical Skills Demonstrated
+- **Programming Languages:** C++, Python
+- **Robotics Frameworks:** ROS, ROS2
+- **Deep Learning:** YOLOv8, FOMO, ResNet8, Model Quantization, Uncertainty Estimation
+- **Embedded Platforms:** Google Coral TPU, Intel Movidius, Raspberry Pi, OAK-D
+- **Navigation:** ros_navigation, Nav2, SMACH, Behavior Trees
+- **Tools:** Git, CI/CD, Bayesian Analysis, Probabilistic Programming
+- **Hardware:** Youbot, Robile, Toyota HSR, Kinova Arms, 3D LIDAR
+- **System Design:** Embedded Systems, Hardware Integration, Data Collection Infrastructure
 
-* K. Jeeveswaran, M. Muthuraja, **D. Nair**, and P. G. Plöger, "**Using
-Active Learning for Assisted Short Answer Grading**" in ICML Workshop on
-Real World Experiment Design and Active Learning, , 2020.
 
-## Education
+## Embedded Software Engineer | Rockwell Collins | 2010 – 2014 
 
-**University of Luxembourg** Luxembourg city, Luxembourg Present <br>
-*Doctoral Candidate*, SpaceR Lab
+### Overview
+Embedded software engineer responsible for developing critical communication infrastructure for the Airbus A350 smart router system, delivering safety-critical aviation software from requirements through deployment.
 
-**Bonn-Rhein-Sieg University Applied Sciences** Sankt Augustin, Germany
-2017 <br>
-*Master of Science*, Autonomous Systems
+### Key Responsibilities
 
-**Centre for Development of Advanced Computing** Hyderabad, India 2010 <br>
-*Post Graduate Diploma*, Embedded Systems Design
+**Avionics Communication System Development**
+- Developed embedded software for the Airbus A350 smart router, enabling seamless air-to-ground connectivity for commercial aviation
+- Designed and implemented the Communication Manager module coordinating multiple communication media (LAN, WLAN, GSM, SATCOM) to provide passengers and crew with uninterrupted service across flight phases
+- Implemented ARINC 822 specification (Air/Ground Wireless Communication - Gatelink) for certified aviation wireless systems
 
-**Xavier's Institute of Technology (Mumbai University)** Mumbai, India
-2009 <br>
-*Bachelor of Technology*, Electronics and Communication Engineering
+**Full-Cycle Safety-Critical Software Development**
+- Executed complete software development lifecycle following DO-178B/DO-178C aviation standards, from requirements specification through integration and verification
+- Authored requirements specifications using IBM Rational DOORS with traceability to system-level requirements
+- Created detailed software designs using UML modeling for complex multi-threaded embedded systems
+- Developed production C++ code for real-time embedded environments with strict timing and reliability constraints
 
-## Achievements
+**Linux Embedded Systems & Driver Development**
+- Developed and maintained custom Linux device drivers for FPGA-based hardware on PowerPC MPC8572 architecture
+- Implemented I2C protocol driver for PCA9555 GPIO expander chip, enabling hardware control interfaces
+- Built Board Support Package (BSP) for Wind River Linux on customized x86 hardware platform
+- Configured and customized bootloaders for board-specific initialization and system bringup
 
-* 1st place in Robocup@work: RoboCup 2019, Sydney, Australia
-* 1st place in Robocup@work: German Open 2019, Magdeburg, Germany
+**Wireless Network Integration**
+- Developed C++ software modules for WLAN controller and access point communication, enabling in-flight connectivity
+- Implemented protocol handlers and state machines for managing wireless network availability and handoffs
+- Ensured robust communication in challenging RF environments with automatic failover mechanisms
 
-## Areas of Interest
+### Technical Skills Demonstrated
+- **Programming:** C++, Embedded C
+- **Platforms:** PowerPC MPC8572, x86, Wind River Linux
+- **Driver Development:** Linux Kernel Modules, FPGA Drivers, I2C Protocol
+- **Aviation Standards:** ARINC 822, DO-178B/DO-178C
+- **Tools:** IBM Rational DOORS, UML, Bootloaders (U-Boot)
+- **Protocols:** LAN, WLAN, GSM, SATCOM, I2C
+- **Hardware:** FPGA, PCA9555, Custom Avionics Hardware
 
-* Robotics design 
-* Integration Deep learning Architectures
-* Embedded system design
+---
+
+# Education
+
+### Master of Science in Autonomous Systems
+**Bonn-Rhein-Sieg University of Applied Sciences** | Sankt Augustin, Germany | 2017
+
+### Post Graduate Diploma in Embedded Systems Design
+**Centre for Development of Advanced Computing** | Hyderabad, India | 2010
+
+### Bachelor of Technology in Electronics and Communication Engineering
+**Xavier's Institute of Technology (Mumbai University)** | Mumbai, India | 2009
+
+---
+
+# Publications & Open Source
+
+**Publications:**
+
+- **D. Nair**, N. Hochgeschwender, M. Olivares-Mendez, "**Maximum Likelihood Uncertainty Estimation: Robustness to Outliers**", in SafeAI 2022 (AAAI 2022).
+- A. Padalkar, ... **D. Nair**, et al., "**b-it-bots: Our Approach for Autonomous Robotics in Industrial Environments**", RoboCup International Symposium, 2019.
+- K. Jeeveswaran, M. Muthuraja, **D. Nair**, and P. G. Plöger, "**Using Active Learning for Assisted Short Answer Grading**" in ICML Workshop, 2020.
+
+**Open Source Contributions:**
+
+- **b-it-bots** (ROS-based software architecture for youBot industrial mobile robot) - Contributor and Administrator.
+- **sa\_tool\_python** (Python-based tool for fault diagnosis in robots) - Contributor and Maintainer; used as a teaching tool.
+- **BayesPy** (Tools for Bayesian inference with Python) - Contributor.
+
+---
+
+# Awards & Recognition
+
+- **1st place** in Robocup@work: RoboCup 2019, Sydney, Australia
+- **1st place** in Robocup@work: German Open 2019, Magdeburg, Germany
