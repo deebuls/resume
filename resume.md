@@ -81,7 +81,7 @@ Core member of a lean, agile robotics team responsible for developing and mainta
 - **Infrastructure:** Linux Containers (Docker), AWS VPN, Cloud Architecture
 - **Tools:** Git, CI/CD, Calibration Toolchains
 
-### Robotics Software Developer | Bonn-Rhein-Sieg University of Applied Sciences | 2018 – 2022
+## Robotics Software Developer | Bonn-Rhein-Sieg University of Applied Sciences | 2018 – 2022
 
 ### Overview
 Technical lead and software developer for the Sesame Project, responsible for architecting and implementing embedded deep learning solutions for robotic systems. Managed a team of software developers and roboticists while contributing to open-source robotics initiatives and maintaining multiple research robot platforms.

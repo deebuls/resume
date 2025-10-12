@@ -83,6 +83,7 @@ build_resume() {
     
     if [[ $? -eq 0 ]]; then
         print_success "Generated: $output_file"
+        cp $output_file DeebulNairResume.pdf
         return 0
     else
         print_error "Failed to generate $output_file"
