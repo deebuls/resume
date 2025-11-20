@@ -1,6 +1,6 @@
 ---
 title: "Deebul Nair "
-author: "Senior Robotics Engineer"
+author: "Senior Software Engineer"
 geometry: margin=0.5in
 fontfamily: libertinus
 fontsize: 10pt
@@ -16,7 +16,9 @@ fontsize: 10pt
 <!-- **LinkedIn:** linkedin.com/in/deebulnair | **GitHub:** github.com/deebuls --> 
 # Professional Summary
 <!-- Highly experienced and results-driven **Senior Robotics Engineer** with 10+ years of expertise spanning Robotics, Embedded Systems, Deep Learning, and Computer Vision. Proven ability to **design, integrate, and deploy** robust, real-time software solutions on embedded and industrial platforms, specializing in **ROS/ROS2** integration, sensor fusion (Kalman/Particle Filters), and efficient deployment of CNN/DNN models. --> 
-Results-driven **Senior Robotics Engineer** with 10+ years of expertise in robotics, embedded systems, deep learning, and computer vision. Proven track record designing and deploying robust, real-time software solutions across embedded and industrial platforms. Expert in **C, C++,** and **Python** with specialization in **ROS/ROS2** architecture, perception systems, and efficient deployment of deep learning models on edge devices.
+**Senior Software Engineer** with 10+ years of expertise in robotics, embedded systems, deep learning, and Bayesian. 
+Proven track record designing and deploying robust, real-time software solutions across embedded and industrial platforms. 
+Expert in **C, C++,** and **Python** with specialization in Bayesian modelling, state estimation, and efficient deployment of deep learning models on edge devices.
 <!-- Skilled in full software development lifecycle (DO-178B, ISO 26262), FMEA reliability engineering, and open-source contribution. -->
 
 ---
@@ -75,7 +77,7 @@ Core member of a lean, agile robotics team responsible for developing and mainta
 - Designed and deployed custom secure remote management, monitoring, and updates of distributed robot fleets
 
 ### Technical Skills Demonstrated
-- **Robotics Frameworks:** ROS1, ROS2
+- **Robotics Frameworks:** ROS1, ROS2, GTSAM
 - **Sensors:** LIDAR (Hokuyo 2D, Livox 3D), RADAR, Cameras, Laser Sensors
 - **Programming:** Python, C++
 - **Infrastructure:** Linux Containers (Docker), AWS VPN, Cloud Architecture
@@ -97,9 +99,9 @@ Technical lead and software developer for the Sesame Project, responsible for ar
 - Designed and executed model optimization pipelines including architecture modifications, quantization, and pruning to enable real-time inference on embedded hardware (Coral TPU, Intel Movidius, Raspberry Pi, OAK-D)
 - Implemented multiple neural network architectures (YOLOv8, FOMO, ResNet8) optimized for edge deployment with latency and power consumption constraints
 <!-- **ROS/ROS2 Integration & System Architecture** -->
-- Integrated deep learning perception modules seamlessly with ROS/ROS2 ecosystems, ensuring standardized interfaces and real-time communication
-- Established CI/CD pipelines for automated testing, build verification, and deployment across heterogeneous robot platforms
-- Developed state machine architectures using SMACH and Behavior Trees for complex task execution and decision-making logic
+<!-- - Integrated deep learning perception modules seamlessly with ROS/ROS2 ecosystems, ensuring standardized interfaces and real-time communication -->
+<!-- - Established CI/CD pipelines for automated testing, build verification, and deployment across heterogeneous robot platforms -->
+<!-- - Developed state machine architectures using SMACH and Behavior Trees for complex task execution and decision-making logic -->
 <!-- **Robot Platform Maintenance & Development** -->
 - Maintained and supported multiple research robot platforms including Youbot, Robile, Toyota HSR, and Kinova robotic arms
 
@@ -109,18 +111,13 @@ Technical lead and software developer for the Sesame Project, responsible for ar
 <!-- - Optimized path planning and obstacle avoidance parameters for safe and efficient autonomous navigation -->
 
 <!-- **Open-Source Contribution & Community Engagement** -->
-<!-- - Served as maintainer for university open-source robotics projects at [b-it-bots](https://github.com/b-it-bots), managing contributions, issue triage, and release cycles -->
-<!-- - Contributed to probabilistic programming language ecosystems, enhancing tools for uncertainty-aware robotics applications -->
-<!-- - Fostered collaboration within the research community through documentation, code reviews, and knowledge sharing -->
+- Served as maintainer for university open-source robotics projects at [b-it-bots](https://github.com/b-it-bots), managing contributions, issue triage, and release cycles
+- Contributed to probabilistic programming language ecosystems, enhancing tools for uncertainty-aware robotics applications
+- Fostered collaboration within the research community through documentation, code reviews, and knowledge sharing
 
 ### Key Projects & Technical Contributions
 
-**Embedded AI Deployment Framework**
-- Architected end-to-end pipeline for training, optimizing, and deploying neural networks on diverse embedded platforms
-- Achieved real-time inference performance through strategic quantization and hardware-specific optimizations
-- Validated deployment across Coral Edge TPU, Movidius Neural Compute Stick, Raspberry Pi 4, and OAK-D spatial AI camera
-
-**Uncertainty-Aware Perception System**
+**Bayesian Perception System**
 - Implemented single pass uncertainty estimation techniques for DNNs to provide calibrated uncertainty scores
 - Integrated uncertainty metrics into decision-making pipelines to improve system safety and failure detection
 - Validated approach through extensive experimental evaluation using Bayesian statistical methods
@@ -129,6 +126,11 @@ Technical lead and software developer for the Sesame Project, responsible for ar
 - Developed and integrated deterministic uncertainty estimation techniques for Deep Neural Networks to quantify model confidence and improve system dependability
 - Conducted Bayesian analysis and statistical testing for rigorous experiment design and performance reporting
 - Contributed to open-source probabilistic programming languages to advance uncertainty quantification capabilities in the robotics community
+
+**Embedded AI Deployment Framework**
+- Architected end-to-end pipeline for training, optimizing, and deploying neural networks on diverse embedded platforms
+- Achieved real-time inference performance through strategic quantization and hardware-specific optimizations
+- Validated deployment across Coral Edge TPU, Movidius Neural Compute Stick, Raspberry Pi 4, and OAK-D spatial AI camera
 
 **Smart Data Collection & Annotation Platform**
 - Built modular data collection rigs with synchronized multi-sensor recording capabilities
@@ -145,7 +147,7 @@ Technical lead and software developer for the Sesame Project, responsible for ar
 - **Deep Learning:** YOLOv8, FOMO, ResNet8, Model Quantization, Uncertainty Estimation
 - **Embedded Platforms:** Google Coral TPU, Intel Movidius, Raspberry Pi, OAK-D
 - **Navigation:** ros_navigation, Nav2, SMACH, Behavior Trees
-- **Tools:** Git, CI/CD, Bayesian Analysis, Probabilistic Programming
+- **Tools:** Git, CI/CD, Bayesian Analysis, Probabilistic Programming(GTSAM, PyMC3, BayesPy)
 - **Hardware:** Youbot, Robile, Toyota HSR, Kinova Arms, 3D LIDAR
 - **System Design:** Embedded Systems, Hardware Integration, Data Collection Infrastructure
 
@@ -191,6 +193,9 @@ Embedded software engineer responsible for developing critical communication inf
 ---
 
 # Education
+
+### Ph.D. Candidate in Minds,Media,Machine Lab
+**University of Bremen** | Bremen, Germany | 2020-2025
 
 ### Master of Science in Autonomous Systems
 **Bonn-Rhein-Sieg University of Applied Sciences** | Sankt Augustin, Germany | 2017
