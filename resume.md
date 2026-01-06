@@ -26,8 +26,8 @@ Results-driven **Robotics Software Engineer** with 10+ years of expertise in rob
 **Programming Languages:** C, C++, Python  
 **Robotics Frameworks:** ROS/ROS2, ros\_navigation/nav2, MoveIt, SMACH, Behaviour Tree  
 **Computer Vision & ML:** PyTorch, Tensorflow, Tflite, ONNX, OpenCV, PCL, Kornia, Scikit  
-**Embedded & Platforms:** ARM, PowerPC, Coral, Movidius, Raspberry Pi, Windriver Linux, OAK-D, Jetson
 **Tools & DevOps:** Docker, Git, GitHub Actions, Jira, Autotools, Make, CMake  
+**Embedded & Platforms:** ARM, PowerPC, Coral, Movidius, Raspberry Pi, Windriver Linux, OAK-D, Jetson
 
 ---
 
