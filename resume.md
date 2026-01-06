@@ -1,6 +1,6 @@
 ---
 title: "Deebul Nair "
-author: "Senior Robotics Engineer"
+author: " Robotics Software Engineer"
 geometry: margin=0.5in
 fontfamily: libertinus
 fontsize: 10pt
@@ -16,7 +16,7 @@ fontsize: 10pt
 <!-- **LinkedIn:** linkedin.com/in/deebulnair | **GitHub:** github.com/deebuls --> 
 # Professional Summary
 <!-- Highly experienced and results-driven **Senior Robotics Engineer** with 10+ years of expertise spanning Robotics, Embedded Systems, Deep Learning, and Computer Vision. Proven ability to **design, integrate, and deploy** robust, real-time software solutions on embedded and industrial platforms, specializing in **ROS/ROS2** integration, sensor fusion (Kalman/Particle Filters), and efficient deployment of CNN/DNN models. --> 
-Results-driven **Senior Robotics Engineer** with 10+ years of expertise in robotics, embedded systems, deep learning, and computer vision. Proven track record designing and deploying robust, real-time software solutions across embedded and industrial platforms. Expert in **C, C++,** and **Python** with specialization in **ROS/ROS2** architecture, perception systems, and efficient deployment of deep learning models on edge devices.
+Results-driven **Robotics Software Engineer** with 10+ years of expertise in robotics, embedded systems, deep learning, and computer vision. Proven track record designing and deploying robust, real-time software solutions across embedded and industrial platforms. Expert in **C, C++,** and **Python** with specialization in ROS/ROS2 architecture, perception systems, and efficient deployment of deep learning models on edge devices.
 <!-- Skilled in full software development lifecycle (DO-178B, ISO 26262), FMEA reliability engineering, and open-source contribution. -->
 
 ---
@@ -26,15 +26,14 @@ Results-driven **Senior Robotics Engineer** with 10+ years of expertise in robot
 **Programming Languages:** C, C++, Python  
 **Robotics Frameworks:** ROS/ROS2, ros\_navigation/nav2, MoveIt, SMACH, Behaviour Tree  
 **Computer Vision & ML:** PyTorch, Tensorflow, Tflite, ONNX, OpenCV, PCL, Kornia, Scikit  
-**Embedded & Platforms:** ARM, PowerPC, Coral, Movidius, Raspberry Pi, VxWorks, Windriver Linux, OAD-D  
-**Tools & DevOps:** Docker, Kubernetes, Git, GitHub Actions, Jira, IBM Rational DOORS, Autotools, Make, CMake  
-**Domains & Standards:** Sensor Fusion (Kalman/Particle Filters), DO-178B, ISO 26262, FMEA, ARINC 822
+**Embedded & Platforms:** ARM, PowerPC, Coral, Movidius, Raspberry Pi, Windriver Linux, OAK-D, Jetson
+**Tools & DevOps:** Docker, Git, GitHub Actions, Jira, Autotools, Make, CMake  
 
 ---
 
 # Professional Experience
 
-## Senior Robotics Engineer | ST Engineering Applied Solutions | 2022 – Present
+## Robotics Software Engineer | ST Engineering Applied Solutions | 2022 – Present
 
 ### Overview
 Core member of a lean, agile robotics team responsible for developing and maintaining the complete robotics software stack from perception to deployment, enabling autonomous navigation and operation of mobile robot platforms.
@@ -42,6 +41,7 @@ Core member of a lean, agile robotics team responsible for developing and mainta
 ### Key Responsibilities
 
 - Led the design, development, and maintenance of the complete perception system architecture integrating multiple sensor modalities including LIDAR (2D and 3D), RADAR, multi-camera arrays, and single-beam laser sensors
+- Deployed deep learning models on Intel Myriad VPU.
 - Established sensor fusion pipelines and calibration workflows to ensure accurate environmental awareness and robust object detection across diverse operational scenarios
 - Optimized perception algorithms for real-time performance while maintaining high accuracy in dynamic environments
 - Contributed to all layers of the robotics stack including perception, sensor drivers, simulation environments, hardware-in-the-loop (HIL) testing, deployment pipelines, system reliability, fleet management, and CI/CD infrastructure as part of a collaborative, cross-functional team
@@ -54,9 +54,13 @@ Core member of a lean, agile robotics team responsible for developing and mainta
 - Developed LIDAR-based window and door detection algorithms for improved indoor navigation and semantic mapping
 - Implemented robust point cloud processing pipelines to identify architectural features in real-time
 
-**Sensor Calibration Frameworks**
-- Created comprehensive calibration scripts and tooling for 2D Hokuyo LIDAR sensors, ensuring precise distance measurements
-- Developed calibration procedures for 3D Livox LIDAR systems and automating sensor alignment
+<!-- **Sensor Calibration Frameworks** -->
+<!-- - Created comprehensive calibration scripts and tooling for 2D Hokuyo LIDAR sensors, ensuring precise distance measurements -->
+<!-- - Developed calibration procedures for 3D Livox LIDAR systems and automating sensor alignment -->
+
+**Edge AI deployment**
+- Analyzed and optimized inference bottlenecks for deep learning models on Intel Myriad VPUs using the OpenVINO Profiler to maximize SHAVE core utilization and throughput.
+- Profiled and deployed high-performance neural networks on Intel Myriad-based vision accelerators, achieving real-time inference by optimizing layer-by-layer execution latency.
 
 **Hardware Integration**
 - Implemented custom ROS driver for Waveshare motor controllers, enabling seamless integration with the robot's motion control system
@@ -207,6 +211,7 @@ Embedded software engineer responsible for developing critical communication inf
 
 **Publications:**
 
+- **D. Nair**,  A. Pakdaman, P. G. Plöger, "**Performance Evaluation of Low-Cost Machine Vision Cameras for Image-Based Grasp Verification**", in Arxiv, 2020.
 - **D. Nair**, N. Hochgeschwender, M. Olivares-Mendez, "**Maximum Likelihood Uncertainty Estimation: Robustness to Outliers**", in SafeAI 2022 (AAAI 2022).
 - A. Padalkar, ... **D. Nair**, et al., "**b-it-bots: Our Approach for Autonomous Robotics in Industrial Environments**", RoboCup International Symposium, 2019.
 - K. Jeeveswaran, M. Muthuraja, **D. Nair**, and P. G. Plöger, "**Using Active Learning for Assisted Short Answer Grading**" in ICML Workshop, 2020.
