@@ -1,0 +1,194 @@
+/* ============================================================
+   RESUME — ATS-FRIENDLY STYLESHEET
+   ============================================================
+   PURPOSE : Maximum ATS (Applicant Tracking System) parsing
+             accuracy. No decorative elements, no columns, no
+             tables for layout, no icons. Pure linear text flow.
+
+   USAGE   : weasyprint resume.html resume-ats.pdf --stylesheet resume-ats.css
+             pandoc resume.md -t html -o resume.html && weasyprint resume.html resume-ats.pdf
+   ============================================================ */
+
+/* ── Page Setup ─────────────────────────────────────────── */
+@page {
+  size: A4;                   /* or "letter" for US */
+  margin: 18mm 20mm 18mm 20mm;
+}
+
+/* ── Reset ──────────────────────────────────────────────── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ── Body / Root ────────────────────────────────────────── */
+body {
+  font-family: "Times New Roman", Times, serif;
+  /* ATS note: serif fonts (Times, Georgia) are universally
+     recognised by parsers. Avoid icon-fonts or web fonts
+     that may not embed correctly. */
+  font-size: 11pt;
+  line-height: 1.45;
+  color: #000000;             /* pure black — best OCR/parse */
+  background: #ffffff;
+  max-width: 100%;
+}
+
+/* ── Headings ───────────────────────────────────────────── */
+h1 {                          /* Candidate full name */
+  font-size: 18pt;
+  font-weight: bold;
+  text-align: left;           /* ATS prefers left-aligned name */
+  text-transform: uppercase;
+  letter-spacing: 0;
+  margin-bottom: 4pt;
+  border: none;
+  padding: 0;
+}
+
+h2 {                          /* Section titles: EXPERIENCE, EDUCATION … */
+  font-size: 12pt;
+  font-weight: bold;
+  text-transform: uppercase;
+  border-bottom: 1pt solid #000000;
+  margin-top: 12pt;
+  margin-bottom: 4pt;
+  padding-bottom: 2pt;
+  letter-spacing: 0;
+  page-break-after: avoid;
+}
+
+h3 {                          /* Job title / Degree */
+  font-size: 11pt;
+  font-weight: bold;
+  margin-top: 8pt;
+  margin-bottom: 2pt;
+  page-break-after: avoid;
+}
+
+h4 {                          /* Company / Institution */
+  font-size: 11pt;
+  font-weight: normal;
+  font-style: italic;
+  margin-bottom: 2pt;
+}
+
+/* ── Contact Block (directly under h1) ─────────────────── */
+/* Mark up contact info as plain <p> elements, space-separated
+   or one per line. ATS reads left-to-right, top-to-bottom.
+   Avoid tables or CSS columns for contact layout.           */
+.contact {
+  font-size: 10pt;
+  line-height: 1.6;
+  margin-bottom: 8pt;
+}
+
+.contact a {
+  color: #000000;
+  text-decoration: none;      /* some parsers choke on underlines */
+}
+
+/* ── Paragraphs ─────────────────────────────────────────── */
+p {
+  margin-bottom: 4pt;
+  orphans: 3;
+  widows: 3;
+}
+
+/* ── Lists ──────────────────────────────────────────────── */
+ul, ol {
+  margin-left: 16pt;
+  margin-bottom: 4pt;
+  padding-left: 0;
+}
+
+li {
+  margin-bottom: 2pt;
+  line-height: 1.45;
+}
+
+/* Use simple hyphens or bullets — no custom list-style-image */
+ul {
+  list-style-type: disc;
+}
+
+ol {
+  list-style-type: decimal;
+}
+
+/* ── Date / Location metadata ───────────────────────────── */
+/* Wrap dates in <span class="date"> inside an h3/h4 line.
+   Keep them in plain text, not floated or absolutely
+   positioned — floats confuse linear ATS parsers.          */
+.date {
+  font-weight: normal;
+  font-style: normal;
+}
+
+.location {
+  font-weight: normal;
+  font-style: italic;
+}
+
+/* ── Skills Section ─────────────────────────────────────── */
+/* One skill per line or comma-separated inline.
+   Do NOT use CSS columns or tables for skills.             */
+.skills-list {
+  margin-left: 0;
+  list-style: none;
+  padding-left: 0;
+}
+
+.skills-list li::before {
+  content: "• ";
+}
+
+/* ── Links ──────────────────────────────────────────────── */
+a {
+  color: #000000;
+  text-decoration: none;
+}
+
+/* ── Horizontal Rule (optional section divider) ─────────── */
+hr {
+  border: none;
+  border-top: 1pt solid #000000;
+  margin: 8pt 0;
+}
+
+/* ── Print / PDF overrides ──────────────────────────────── */
+@media print {
+  body {
+    font-size: 11pt;
+  }
+
+  h2 {
+    page-break-before: auto;
+  }
+
+  h3, h4 {
+    page-break-after: avoid;
+  }
+
+  ul, ol {
+    page-break-inside: avoid;
+  }
+
+  a[href]::after {
+    content: none;            /* suppress URL expansion in print */
+  }
+}
+
+/* ============================================================
+   ATS CHECKLIST (enforced by this CSS)
+   ✅ Single-column linear layout
+   ✅ Pure black text on white background
+   ✅ Standard serif font (Times New Roman)
+   ✅ No background images, no watermarks
+   ✅ No CSS columns, floats, or grid for content layout
+   ✅ All text selectable (not image-based)
+   ✅ Section headings uppercase + underline (parser anchors)
+   ✅ Dates in plain text, not floated
+   ✅ Links inherit black colour (no highlight artefacts)
+   ============================================================ */

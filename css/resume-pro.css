@@ -1,0 +1,396 @@
+/* ============================================================
+   RESUME — PROFESSIONAL READABILITY STYLESHEET
+   For: Experienced professionals (10+ years)
+   ============================================================
+   DESIGN PRINCIPLES
+   ─────────────────
+   • Strong typographic hierarchy — recruiter scans in 6 sec
+   • Subtle two-column header, single-column body (ATS-safer
+     than full two-column layouts)
+   • Generous white space — signals confidence, not desperation
+   • Muted accent colour — professional, not flashy
+   • Section anchors with left rule — easy eye-travel
+   • Compact but never cramped bullet points
+   • PDF text remains selectable (ATS fallback safe)
+
+   USAGE
+   ─────
+   weasyprint resume.html resume-pro.pdf --stylesheet resume-pro.css
+   ============================================================ */
+
+/* ── Google Fonts (optional — embed if offline needed) ───── */
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Source+Sans+3:wght@300;400;600;700&display=swap');
+/*
+   Fallback stack below works without internet.
+   EB Garamond  → elegant serif for name & section titles
+   Source Sans 3→ clean humanist sans for body text
+*/
+
+/* ── CSS Custom Properties ──────────────────────────────── */
+:root {
+  --color-ink:        #1a1a1a;   /* near-black body text */
+  --color-muted:      #4a4a4a;   /* secondary text, dates */
+  --color-faint:      #7a7a7a;   /* tertiary: location, minor */
+  --color-accent:     #1e3a5f;   /* navy — trustworthy, senior */
+  --color-rule:       #c8c8c8;   /* light dividers */
+  --color-accent-bar: #2e5c8a;   /* left-bar accent on sections */
+  --color-bg:         #ffffff;
+
+  --font-serif:   "EB Garamond", Georgia, "Times New Roman", serif;
+  --font-sans:    "Source Sans 3", "Helvetica Neue", Arial, sans-serif;
+
+  --size-name:    26pt;
+  --size-tagline:  11pt;
+  --size-section:  11pt;
+  --size-body:     10.5pt;
+  --size-small:    9.5pt;
+
+  --space-section: 14pt;
+  --space-entry:   8pt;
+  --space-item:    3pt;
+}
+
+/* ── Page Setup ─────────────────────────────────────────── */
+@page {
+  size: A4;
+  margin: 16mm 22mm 16mm 22mm;
+
+  @bottom-right {
+    content: counter(page) " / " counter(pages);
+    font-family: var(--font-sans);
+    font-size: 8pt;
+    color: var(--color-faint);
+  }
+}
+
+/* ── Reset ──────────────────────────────────────────────── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ── Body ───────────────────────────────────────────────── */
+body {
+  font-family: var(--font-sans);
+  font-size: var(--size-body);
+  line-height: 1.5;
+  color: var(--color-ink);
+  background: var(--color-bg);
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+/* ════════════════════════════════════════════════════════════
+   HEADER BLOCK
+   ════════════════════════════════════════════════════════════ */
+header, .resume-header {
+  border-bottom: 2pt solid var(--color-accent);
+  padding-bottom: 10pt;
+  margin-bottom: var(--space-section);
+}
+
+/* Candidate full name */
+h1 {
+  font-family: var(--font-serif);
+  font-size: var(--size-name);
+  font-weight: 700;
+  color: var(--color-accent);
+  letter-spacing: -0.3pt;
+  line-height: 1.1;
+  margin-bottom: 3pt;
+}
+
+/* Professional title / tagline under name */
+.tagline, .subtitle {
+  font-family: var(--font-sans);
+  font-size: var(--size-tagline);
+  font-weight: 300;
+  color: var(--color-muted);
+  text-transform: uppercase;
+  letter-spacing: 1.5pt;
+  margin-bottom: 7pt;
+}
+
+/* Contact row */
+.contact {
+  font-size: var(--size-small);
+  color: var(--color-muted);
+  line-height: 1.7;
+}
+
+.contact a {
+  color: var(--color-accent);
+  text-decoration: none;
+}
+
+/* Separator dot between contact items */
+.contact .sep {
+  margin: 0 5pt;
+  color: var(--color-rule);
+}
+
+/* ════════════════════════════════════════════════════════════
+   SUMMARY / PROFILE BLOCK
+   (place immediately after header)
+   ════════════════════════════════════════════════════════════ */
+.summary, .profile {
+  font-size: 10.5pt;
+  line-height: 1.6;
+  color: var(--color-ink);
+  font-style: italic;
+  border-left: 3pt solid var(--color-accent-bar);
+  padding-left: 10pt;
+  margin-bottom: var(--space-section);
+}
+
+/* ════════════════════════════════════════════════════════════
+   SECTION HEADINGS  (h2)
+   ════════════════════════════════════════════════════════════ */
+h2 {
+  font-family: var(--font-sans);
+  font-size: var(--size-section);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.8pt;
+  color: var(--color-accent);
+  margin-top: var(--space-section);
+  margin-bottom: 6pt;
+  padding-bottom: 3pt;
+  border-bottom: 0.75pt solid var(--color-rule);
+  page-break-after: avoid;
+}
+
+/* ════════════════════════════════════════════════════════════
+   EXPERIENCE / EDUCATION ENTRIES
+   ════════════════════════════════════════════════════════════ */
+
+/* Each job/degree block */
+.entry, article {
+  margin-bottom: var(--space-entry);
+  padding-left: 0;
+  page-break-inside: avoid;
+}
+
+/* Job title / Degree */
+h3 {
+  font-family: var(--font-sans);
+  font-size: 10.5pt;
+  font-weight: 700;
+  color: var(--color-ink);
+  margin-bottom: 1pt;
+  page-break-after: avoid;
+}
+
+/* Company / Institution line */
+h4 {
+  font-family: var(--font-sans);
+  font-size: 10pt;
+  font-weight: 600;
+  color: var(--color-accent);
+  margin-bottom: 2pt;
+  page-break-after: avoid;
+}
+
+/* Date + location metadata row */
+.meta {
+  font-size: var(--size-small);
+  color: var(--color-faint);
+  margin-bottom: 4pt;
+  display: flex;
+  justify-content: space-between;  /* date left, location right */
+  gap: 8pt;
+}
+
+.meta .date   { font-weight: 600; color: var(--color-muted); }
+.meta .loc    { font-style: italic; }
+
+/* Promotion / career ladder within same company */
+.sub-role {
+  margin-top: 4pt;
+  padding-left: 10pt;
+  border-left: 2pt solid var(--color-rule);
+}
+
+/* ════════════════════════════════════════════════════════════
+   BULLET POINTS — Achievement-first formatting
+   ════════════════════════════════════════════════════════════ */
+ul {
+  list-style: none;
+  padding-left: 0;
+  margin-bottom: var(--space-item);
+}
+
+ul li {
+  position: relative;
+  padding-left: 13pt;
+  margin-bottom: 2.5pt;
+  line-height: 1.48;
+  color: var(--color-ink);
+}
+
+ul li::before {
+  content: "▸";
+  position: absolute;
+  left: 0;
+  color: var(--color-accent-bar);
+  font-size: 9pt;
+  top: 1pt;
+}
+
+/* Nested bullets (sub-points) */
+ul ul {
+  margin-top: 2pt;
+  margin-left: 8pt;
+}
+
+ul ul li::before {
+  content: "–";
+  color: var(--color-faint);
+}
+
+ol {
+  padding-left: 16pt;
+  margin-bottom: var(--space-item);
+}
+
+ol li {
+  margin-bottom: 2.5pt;
+  line-height: 1.48;
+}
+
+/* ── Highlight numbers / metrics inline ─────────────────── */
+/* Use <strong> inside bullets for quantified achievements    */
+strong {
+  font-weight: 700;
+  color: var(--color-accent);
+}
+
+em {
+  font-style: italic;
+  color: var(--color-muted);
+}
+
+/* ════════════════════════════════════════════════════════════
+   SKILLS SECTION
+   ════════════════════════════════════════════════════════════ */
+.skills-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;   /* two-column skills */
+  gap: 4pt 20pt;
+  margin-bottom: 4pt;
+}
+
+.skill-category {
+  margin-bottom: 5pt;
+}
+
+.skill-category .label {
+  font-weight: 700;
+  font-size: var(--size-small);
+  color: var(--color-accent);
+  text-transform: uppercase;
+  letter-spacing: 0.8pt;
+  display: block;
+  margin-bottom: 2pt;
+}
+
+.skill-category .items {
+  font-size: var(--size-small);
+  color: var(--color-muted);
+  line-height: 1.55;
+}
+
+/* Inline tag-style skill pills (alternative) */
+.skill-tag {
+  display: inline-block;
+  background: #edf2f7;
+  color: var(--color-accent);
+  border-radius: 2pt;
+  padding: 1pt 5pt;
+  margin: 1.5pt 2pt 1.5pt 0;
+  font-size: 8.5pt;
+  font-weight: 600;
+  letter-spacing: 0.3pt;
+}
+
+/* ════════════════════════════════════════════════════════════
+   CERTIFICATIONS / AWARDS
+   ════════════════════════════════════════════════════════════ */
+.cert-list {
+  list-style: none;
+  padding-left: 0;
+}
+
+.cert-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  font-size: 10pt;
+  margin-bottom: 3pt;
+  gap: 8pt;
+}
+
+.cert-list .cert-name { color: var(--color-ink); font-weight: 600; }
+.cert-list .cert-body { color: var(--color-muted); font-style: italic; }
+.cert-list .cert-year { color: var(--color-faint); font-size: var(--size-small); white-space: nowrap; }
+
+/* ════════════════════════════════════════════════════════════
+   MISCELLANEOUS TYPOGRAPHY
+   ════════════════════════════════════════════════════════════ */
+p {
+  margin-bottom: 4pt;
+  line-height: 1.5;
+}
+
+a {
+  color: var(--color-accent);
+  text-decoration: none;
+}
+
+hr {
+  border: none;
+  border-top: 0.5pt solid var(--color-rule);
+  margin: 8pt 0;
+}
+
+/* Small helper class */
+.text-muted  { color: var(--color-muted); }
+.text-faint  { color: var(--color-faint); }
+.text-accent { color: var(--color-accent); }
+.text-small  { font-size: var(--size-small); }
+.text-upper  { text-transform: uppercase; letter-spacing: 1pt; }
+
+/* ════════════════════════════════════════════════════════════
+   PRINT / PDF OVERRIDES
+   ════════════════════════════════════════════════════════════ */
+@media print {
+  body { font-size: var(--size-body); }
+
+  h2 { page-break-before: auto; }
+  h3, h4 { page-break-after: avoid; }
+
+  .entry, article { page-break-inside: avoid; }
+
+  a[href]::after { content: none; }
+
+  /* Ensure accent colours print */
+  h1, h2, h4, strong { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .skill-tag         { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}
+
+/* ════════════════════════════════════════════════════════════
+   READABILITY CHECKLIST (enforced by this stylesheet)
+   ✅ Two-font system: serif name + sans body → clear hierarchy
+   ✅ Navy accent — authority without aggression
+   ✅ 10.5–11pt body at 1.5 line-height — optimal for 40+ readers
+   ✅ Left-aligned, ragged-right — fastest reading speed
+   ✅ Section caps + wide tracking → instant landmark scanning
+   ✅ Italic summary block → executive summary stands out
+   ✅ ▸ bullets → draws eye down achievement list
+   ✅ <strong> highlights metrics in accent colour
+   ✅ .meta row shows date left / location right — glanceable
+   ✅ Skills grid → two columns for density without clutter
+   ✅ Page numbers → multi-page navigation
+   ✅ page-break-inside: avoid on entries → no orphaned bullets
+   ════════════════════════════════════════════════════════════ */

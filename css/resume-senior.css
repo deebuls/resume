@@ -1,0 +1,314 @@
+/* ============================================================
+   RESUME — COMPACT SENIOR ENGINEER STYLESHEET
+   Optimized for dense, high-impact technical resumes (10+ years)
+   ============================================================ */
+
+/* ── Google Fonts ────────────────────────────────────────── */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Lora:ital,wght@0,500;0,700;1,400&display=swap');
+
+/* ── CSS Custom Properties ──────────────────────────────── */
+:root {
+  --color-ink:        #1e293b;   /* Slate 800 - softer on eyes than pure black */
+  --color-muted:      #475569;   /* Slate 600 - secondary text, descriptions */
+  --color-faint:      #64748b;   /* Slate 500 - metadata, dates, locations */
+  --color-accent:     #0f172a;   /* Slate 900 - high contrast for primary titles */
+  --color-brand:      #1e3a8a;   /* Deep Navy - authoritative tech accent */
+  --color-rule:       #cbd5e1;   /* Clean divider line */
+  --color-bg:         #ffffff;
+
+  /* Typographic Pairing: Serif headers for authority, clean sans for tech stack readability */
+  --font-serif:   "Lora", Georgia, serif;
+  --font-sans:    "Inter", "Helvetica Neue", Arial, sans-serif;
+
+  /* Downscaled for maximum information density without eye strain */
+  --size-name:    22pt;
+  --size-tagline: 10pt;
+  --size-section: 11pt;
+  --size-body:    9.5pt;
+  --size-small:   8.5pt;
+
+  /* Tightened layout scales */
+  --space-section: 10pt;
+  --space-entry:   6pt;
+  --space-item:    1.5pt;
+}
+
+/* ── Page Setup ─────────────────────────────────────────── */
+@page {
+  size: A4;
+  margin: 12mm 16mm 12mm 16mm; /* Optimized compact margins */
+
+  @bottom-right {
+    content: counter(page) " / " counter(pages);
+    font-family: var(--font-sans);
+    font-size: 7.5pt;
+    color: var(--color-faint);
+  }
+}
+
+/* ── Reset ──────────────────────────────────────────────── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ── Body ───────────────────────────────────────────────── */
+body {
+  font-family: var(--font-sans);
+  font-size: var(--size-body);
+  line-height: 1.4; /* Crisper line height for high density */
+  color: var(--color-ink);
+  background: var(--color-bg);
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+/* ════════════════════════════════════════════════════════════
+   HEADER BLOCK (Compact Flex Layout)
+   ════════════════════════════════════════════════════════════ */
+header, .resume-header {
+  border-bottom: 1.5pt solid var(--color-brand);
+  padding-bottom: 6pt;
+  margin-bottom: var(--space-section);
+}
+
+h1 {
+  font-family: var(--font-serif);
+  font-size: var(--size-name);
+  font-weight: 700;
+  color: var(--color-accent);
+  letter-spacing: -0.2pt;
+  line-height: 1.05;
+  margin-bottom: 2pt;
+}
+
+.tagline, .subtitle {
+  font-family: var(--font-sans);
+  font-size: var(--size-tagline);
+  font-weight: 500;
+  color: var(--color-brand);
+  text-transform: uppercase;
+  letter-spacing: 1pt;
+  margin-bottom: 4pt;
+}
+
+.contact {
+  font-size: var(--size-small);
+  color: var(--color-muted);
+  line-height: 1.4;
+}
+
+.contact a {
+  color: var(--color-brand);
+  text-decoration: none;
+}
+
+.contact .sep {
+  margin: 0 4pt;
+  color: var(--color-rule);
+}
+
+/* ════════════════════════════════════════════════════════════
+   SUMMARY / PROFILE BLOCK
+   ════════════════════════════════════════════════════════════ */
+.summary, .profile {
+  font-size: var(--size-body);
+  line-height: 1.45;
+  color: var(--color-muted);
+  border-left: 2.5pt solid var(--color-brand);
+  padding-left: 8pt;
+  margin-bottom: var(--space-section);
+}
+
+/* ════════════════════════════════════════════════════════════
+   SECTION HEADINGS (h2)
+   ════════════════════════════════════════════════════════════ */
+h2 {
+  font-family: var(--font-sans);
+  font-size: var(--size-section);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1pt;
+  color: var(--color-accent);
+  margin-top: var(--space-section);
+  margin-bottom: 4pt;
+  padding-bottom: 2pt;
+  border-bottom: 0.5pt solid var(--color-rule);
+  page-break-after: avoid;
+}
+
+/* ════════════════════════════════════════════════════════════
+   EXPERIENCE / EDUCATION ENTRIES
+   ════════════════════════════════════════════════════════════ */
+.entry, article {
+  margin-bottom: var(--space-entry);
+  page-break-inside: avoid;
+}
+
+/* Main title header line combining Job Title & Company/Meta */
+.entry-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 1pt;
+}
+
+h3 {
+  font-family: var(--font-sans);
+  font-size: 9.5pt;
+  font-weight: 700;
+  color: var(--color-accent);
+}
+
+h4 {
+  font-family: var(--font-sans);
+  font-size: 9.5pt;
+  font-weight: 500;
+  color: var(--color-brand);
+}
+
+/* Date & Location metadata */
+.meta {
+  font-size: var(--size-small);
+  color: var(--color-faint);
+  display: flex;
+  gap: 6pt;
+}
+
+.meta .date   { font-weight: 600; color: var(--color-muted); }
+.meta .loc    { font-style: italic; }
+
+.sub-role {
+  margin-top: 2pt;
+  padding-left: 8pt;
+  border-left: 1.5pt solid var(--color-rule);
+}
+
+/* ════════════════════════════════════════════════════════════
+   BULLET POINTS
+   ════════════════════════════════════════════════════════════ */
+ul {
+  list-style: none;
+  padding-left: 0;
+  margin-bottom: var(--space-item);
+}
+
+ul li {
+  position: relative;
+  padding-left: 10pt;
+  margin-bottom: 1.5pt;
+  line-height: 1.35;
+  color: var(--color-ink);
+}
+
+/* Subtle dot instead of heavy pointer arrow for modern look */
+ul li::before {
+  content: "•";
+  position: absolute;
+  left: 2pt;
+  color: var(--color-brand);
+  font-size: 8pt;
+  top: 0;
+}
+
+ul ul {
+  margin-top: 1pt;
+  margin-left: 6pt;
+}
+
+ul ul li::before {
+  content: "–";
+  color: var(--color-faint);
+}
+
+/* Highlighting architectural milestones or metrics */
+strong {
+  font-weight: 600;
+  color: var(--color-accent);
+}
+
+/* ════════════════════════════════════════════════════════════
+   SKILLS SECTION (Compact Engineering Grid)
+   ════════════════════════════════════════════════════════════ */
+.skills-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr; 
+  gap: 3pt 15pt;
+  margin-bottom: 2pt;
+}
+
+.skill-category {
+  margin-bottom: 2pt;
+}
+
+.skill-category .label {
+  font-weight: 700;
+  font-size: 8.5pt;
+  color: var(--color-brand);
+  text-transform: uppercase;
+  letter-spacing: 0.5pt;
+  display: inline; /* Changed to inline to keep text dense */
+}
+
+.skill-category .label::after {
+  content: ": ";
+}
+
+.skill-category .items {
+  display: inline;
+  font-size: 8.5pt;
+  color: var(--color-muted);
+}
+
+/* Inline tag pills (if your markdown parser renders them) */
+.skill-tag {
+  display: inline-block;
+  background: #f1f5f9; /* Slate 100 */
+  color: var(--color-brand);
+  border-radius: 2pt;
+  padding: 0.5pt 4pt;
+  margin: 1pt 1pt 1pt 0;
+  font-size: 8pt;
+  font-weight: 500;
+}
+
+/* ════════════════════════════════════════════════════════════
+   CERTIFICATIONS / AWARDS
+   ════════════════════════════════════════════════════════════ */
+.cert-list {
+  list-style: none;
+  padding-left: 0;
+}
+
+.cert-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  font-size: 9pt;
+  margin-bottom: 2pt;
+}
+
+.cert-list .cert-name { color: var(--color-ink); font-weight: 600; }
+.cert-list .cert-body { color: var(--color-muted); font-style: italic; }
+.cert-list .cert-year { color: var(--color-faint); font-size: var(--size-small); }
+
+/* ── Miscellaneous ──────────────────────────────────────── */
+p {
+  margin-bottom: 3pt;
+  line-height: 1.4;
+}
+
+hr {
+  border: none;
+  border-top: 0.5pt solid var(--color-rule);
+  margin: 6pt 0;
+}
+
+/* ── Print / PDF Overrides ──────────────────────────────── */
+@media print {
+  body { font-size: var(--size-body); }
+  h2 { page-break-before: auto; }
+  h3, h4 { page-break-after: avoid; }
+  .entry, article { page-break-inside: avoid; }
+}
