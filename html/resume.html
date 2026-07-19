@@ -2,32 +2,25 @@
 <!-- **LinkedIn:** linkedin.com/in/deebulnair | **GitHub:** github.com/deebuls -->
 <hr />
 <h1 id="professional-summary">Professional Summary</h1>
-<p>Results-driven <strong>Senior Robotics Engineer</strong> with over 10
-years of experience delivering intelligent, scalable solutions across
-robotics, computer vision, machine learning, and embedded systems.
-Proven track record designing, implementing, and validating autonomous
-systems functionality and multi-sensor perception pipelines in dynamic,
-ambiguous environments. Expert in C++ and Python, with deep expertise in
-establishing automated processes for large-scale data analysis, machine
-learning model development, and comparative quantitative evaluation to
-solve complex customer challenges. A collaborative technical leader
+<p><strong>Senior Robotics Engineer</strong> with over 15 years of
+experience delivering intelligent, scalable solutions across robotics,
+probabilistic estimation, computer vision, and embedded systems. Expert
+in <strong>C++</strong> and <strong>Python</strong>, with deep expertise
+in ROS/ROS2 architecture, closed-loop control integration, and
+multi-sensor fusion pipelines. A collaborative technical leader
 dedicated to driving innovation, establishing best practices, and
 supporting team success through mentorship and open communication.</p>
 <hr />
 <h1 id="technical-skills">Technical Skills</h1>
 <ul>
 <li><p><strong>Robotics &amp; Autonomous Systems:</strong> ROS/ROS2,
-ros_navigation/nav2, MoveIt, SMACH, Behavior Trees, Kinova Arms, Toyota
-HSR, Mobile Robot Platforms</p></li>
-<li><p><strong>Artificial Intelligence &amp; Machine Learning:</strong>
-PyTorch, TensorFlow, TFLite, ONNX, YOLOv8, FOMO, ResNet8, Scikit-learn,
-Model Quantization &amp; Pruning, Uncertainty Estimation</p></li>
-<li><p><strong>Computer Vision &amp; Perception:</strong> OpenCV, PCL
-(Point Cloud Library), Kornia, 2D/3D LIDAR Feature Detection, RADAR,
-Multi-Camera Arrays, Sensor Fusion (Kalman/Particle Filters)</p></li>
-<li><p><strong>Automated Processes &amp; DevOps:</strong> Docker,
-Kubernetes, CI/CD Deployment Pipelines, GitHub Actions, Git, CMake,
-Autotools, Make, Jira, Linux Containers</p></li>
+ros_navigation/nav2, MoveIt, SMACH, Behavior Trees, Kinova Arms</p></li>
+<li><p><strong>Computer Vision &amp; Perception:</strong> GTSAM, OpenCV,
+PCL (Point Cloud Library), Kornia, RADAR, Multi-Camera Arrays, Sensor
+Fusion (Kalman/Particle Filters)</p></li>
+<li><p><strong>Automated Processes &amp; DevOps:</strong> Gazebo
+Simulation, Hardware-in-the-Loop (HIL) Testing, Sensor Calibration,
+Docker, Kubernetes, CI/CD, GitHub Actions, Git, CMake</p></li>
 <li><p><strong>Embedded &amp; Scalable Platforms:</strong> ARM, PowerPC,
 Google Coral TPU, Intel Movidius, Raspberry Pi, OAK-D, Wind River Linux,
 VxWorks, AWS Cloud Architecture</p></li>
@@ -49,16 +42,23 @@ autonomous mobile robot operations at scale.</p>
 <h3 id="key-responsibilities-alignments">Key Responsibilities &amp;
 Alignments</h3>
 <ul>
-<li><p><strong>Develop and Implement Intelligent Solutions:</strong>
-Designed, developed, and maintained complete perception system
-architectures and hardware-in-the-loop (HIL) testing setups, utilizing
-2D/3D LIDAR, RADAR, and multi-camera arrays to solve complex
-environmental mapping and operational challenges.</p></li>
+<li><p><strong>State Estimation &amp; Sensor Fusion:</strong> Designed
+and developed robust state estimation pipelines for robot localization
+by fusing data from multiple sensors, including the integration of two
+single-beam sensors for real-time tracking.</p></li>
+<li><p><strong>Feature-Based Estimation:</strong> Built and deployed
+sensor fusion modules combining 2D/3D LiDAR data, radar and robot motion
+profiles to reliably estimate wall features and environmental
+boundaries.</p></li>
 <li><p><strong>Design Autonomous System Functionality:</strong>
 Specifying and implementing core functionalities for robotic navigation,
 including point cloud processing pipelines, custom ROS drivers for
 motion control, and real-time feature detection algorithms for dynamic
 indoor environments.</p></li>
+<li><p><strong>Digital Twin &amp; Simulation :</strong> Maintained an
+ultra-precise digital twin simulation in Gazebo and developed custom
+calibration procedures to align virtual physics and states seamlessly
+with physical hardware realities.</p></li>
 <li><p><strong>Establish Scalable, Automated Processes:</strong>
 Formulated robust sensor fusion pipelines and automated calibration
 frameworks for 2D/3D LIDAR systems, ensuring precise quantitative data
@@ -69,6 +69,17 @@ modernise software stacks (migrating from ROS1 to ROS2), deploy
 containerised software via Linux containers, and architect secure AWS
 VPN-based fleet management infrastructure for remote diagnostics and
 over-the-air updates at scale.</p></li>
+<li><p><strong>Closed-Loop Control &amp; Perception
+Integration:</strong> Implement closed-loop control algorithms,
+including vision-based control loops for infrared camera floor marker
+following and fiducial marker localization for precise robot
+docking.</p></li>
+<li><p><strong>Safety-Critical Systems Integration</strong>: Designed
+and deployed a robust collision-checking sensor concept by integrating
+SIL-certified RADARs with a SICK safety PLC.</p></li>
+<li><p><strong>PLC Programming</strong>: Programmed WAGO PLCs and
+engineered custom integration frameworks to bridge ROS2 messages with
+industrial PLC systems.</p></li>
 <li><p><strong>Drive Innovation &amp; Best Practices:</strong> Shaped
 core system architecture decisions, spearheaded rigorous code reviews,
 and established automated CI/CD deployment pipelines to maintain high
@@ -87,24 +98,27 @@ cross-functional technical teams.</p>
 <h3 id="key-responsibilities-alignments-1">Key Responsibilities &amp;
 Alignments</h3>
 <ul>
-<li><p><strong>Machine Learning Model Development &amp;
-Validation:</strong> Architected end-to-end ML deployment pipelines;
-developed, trained, and optimized neural network architectures (YOLOv8,
-FOMO, ResNet8) for resource-constrained edge hardware using quantization
-and pruning.</p></li>
+<li><p><strong>Optimization-Based Estimation:</strong> Developed and
+integrated robust, filter-based and optimization-based estimators in C++
+using GTSAM frameworks for advanced vehicle state estimation.</p></li>
+<li><p><strong>Uncertainty Estimation in Factor Graphs:</strong>
+Integrated Deep Neural Network (DNN) output uncertainty within GTSAM
+factor graphs by implementing a robust Laplace distribution model to
+handle outliers and improve tracking reliability.</p></li>
+<li><p><strong>Advanced Manipulation &amp; Kinematics:</strong>
+Implemented 6 DoF path planning for a Kinova robotic arm using
+MoveIt/ROS2 planning frameworks; developed and maintained a custom
+Python wrapper (<code>youbot_pykdl</code>) to streamline kinematic and
+dynamic computations for industrial mobile robots.</p></li>
+<li><p><strong>Implementing Autonomous System Behaviors:</strong>
+Programmed complex task execution, decision-making logic, and platform
+behaviors using SMACH and Behavior Trees, integrating perception modules
+seamlessly into ROS/ROS2 ecosystems.</p></li>
 <li><p><strong>Comparative Quantitative Evaluation:</strong> Integrated
 deterministic uncertainty estimation tech into Deep Neural Networks to
 quantify model confidence; conducted rigorous Bayesian analysis and
 statistical performance evaluations to validate system safety and
 failure-detection dependability.</p></li>
-<li><p><strong>Implementing Autonomous System Behaviors:</strong>
-Programmed complex task execution, decision-making logic, and platform
-behaviors using SMACH and Behavior Trees, integrating perception modules
-seamlessly into ROS/ROS2 ecosystems.</p></li>
-<li><p><strong>Navigating Ambiguity in a Dynamic Environment:</strong>
-Guided cross-functional teams through the full development lifecycle
-from highly ambiguous, undefined project requirements to concrete system
-architectures, hardware selection, and deployment.</p></li>
 <li><p><strong>Team Growth, Mentorship, and Open Source:</strong>
 Supervised and mentored software developers and roboticists; supported
 team success and open communication by managing university open-source
@@ -164,16 +178,15 @@ Outliers</strong>”, in SafeAI 2022 (AAAI 2022).</li>
 <li>A. Padalkar, … <strong>D. Nair</strong>, et al., “<strong>b-it-bots:
 Our Approach for Autonomous Robotics in Industrial
 Environments</strong>”, RoboCup International Symposium, 2019.</li>
-<li>K. Jeeveswaran, M. Muthuraja, <strong>D. Nair</strong>, and P. G.
-Plöger, “<strong>Using Active Learning for Assisted Short Answer
-Grading</strong>” in ICML Workshop, 2020.</li>
 </ul>
 <p><strong>Open Source Contributions:</strong></p>
 <ul>
+<li><strong>youbot_pykdl</strong> (Python wrapper for youBot robot using
+Kinematics and Dynamics Library) - Author and Maintainer.</li>
 <li><strong>b-it-bots</strong> (ROS-based software architecture for
 youBot industrial mobile robot) - Contributor and Administrator.</li>
 <li><strong>sa_tool_python</strong> (Python-based tool for fault
-diagnosis in robots) - Contributor and Maintainer; used as a teaching
+diagnosis in robots) - Author and Maintainer; used as a teaching
 tool.</li>
 <li><strong>BayesPy</strong> (Tools for Bayesian inference with Python)
 - Contributor.</li>
